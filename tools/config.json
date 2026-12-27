@@ -1,0 +1,33 @@
+{
+ "n": 4786,
+ "name": "Performance Art Organizer",
+ "function": "performance art organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ff70a6",
+ "layout": "spotlight",
+ "port": 47860,
+ "defaults": [
+  50.0,
+  12.5,
+  2.0,
+  8.0
+ ],
+ "result": [
+  37.5,
+  4.69,
+  28.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (performances)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"26\" y=\"26\" width=\"68\" height=\"68\" fill=\"none\" stroke=\"#ff70a6\" stroke-width=\"6\"/><circle cx=\"60\" cy=\"60\" r=\"14\" fill=\"#ff70a6\"/><path d=\"M26 60 h20 M74 60 h20\" stroke=\"#ff70a6\" stroke-width=\"5\"/></svg>"
+}
